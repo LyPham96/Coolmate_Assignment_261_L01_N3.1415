@@ -1,0 +1,59 @@
+{
+  "total": 7559,
+  "counts": {
+    "QuyenHan": 8,
+    "VaiTro": 6,
+    "CoQuyen": 20,
+    "TaiKhoan": 158,
+    "SoDienThoai": 158,
+    "HangThanhVien": 5,
+    "KhachHang": 150,
+    "NhanVien": 8,
+    "LichSuQuanLy": 8,
+    "DiaChiGiaoHang": 200,
+    "BienDongDiem": 300,
+    "DanhMuc": 15,
+    "SanPham": 100,
+    "PhienBanSanPham": 900,
+    "TonKho": 900,
+    "HinhAnhSanPham": 100,
+    "MaGiamGia": 11,
+    "LuuMa": 612,
+    "YeuThich": 560,
+    "GioHang": 150,
+    "ChiTietGioHang": 410,
+    "DonHang": 500,
+    "ChiTietDonHang": 1500,
+    "ThanhToan": 500,
+    "DanhGia": 200,
+    "YeuCauDoiTra": 80
+  },
+  "product_status": {
+    "DANG_BAN": 90,
+    "NGUNG_BAN": 10
+  },
+  "order_status": {
+    "HOAN_THANH": 324,
+    "CHO_XAC_NHAN": 52,
+    "DANG_CHUAN_BI": 46,
+    "DANG_GIAO": 39,
+    "DA_HUY": 39
+  },
+  "review_status": {
+    "HIEN_THI": 191,
+    "AN": 9
+  },
+  "promo_usage": {
+    "4": 6,
+    "7": 3,
+    "2": 7,
+    "5": 2,
+    "8": 4,
+    "3": 5,
+    "6": 3,
+    "1": 46,
+    "10": 10,
+    "11": 45,
+    "9": 23
+  }
+}
